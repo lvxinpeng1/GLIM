@@ -23,3 +23,22 @@ For classification, start a local inference server that supports chat completion
 ```bash
 python -m classification.run --data-dir data --ports 8000
 ```
+
+## Citation
+
+If you use GLIM in your research, please cite our [NeurIPS 2025 paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/464917b6103e074e1f9df7a2bf3bf6ba-Abstract-Conference.html).
+
+```bibtex
+@inproceedings{NEURIPS2025_464917b6,
+  author    = {Lv, Xinpeng and Mao, Yunxin and Li, Haoxuan and Liang, Ke and
+               Yang, Jinxuan and Huang, Wanrong and Chi, Haoang and Chen, Huan and
+               Lan, Long and Chen, Yuanlong and Yang, Wenjing and Wang, Haotian},
+  title     = {Breaking the Gradient Barrier: Unveiling Large Language Models for Strategic Classification},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2025},
+  volume    = {38},
+  pages     = {54834--54869},
+  doi       = {10.52202/085713-1644},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2025/file/464917b6103e074e1f9df7a2bf3bf6ba-Paper-Conference.pdf}
+}
+```
