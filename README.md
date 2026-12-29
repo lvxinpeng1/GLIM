@@ -26,7 +26,10 @@ python -m classification.run --data-dir data --ports 8000
 
 ## Citation
 
-If you use GLIM in your research, please cite our [NeurIPS 2025 paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/464917b6103e074e1f9df7a2bf3bf6ba-Abstract-Conference.html).
+Xinpeng Lv et al. “[Breaking the Gradient Barrier: Unveiling Large Language Models for Strategic Classification](https://proceedings.neurips.cc/paper_files/paper/2025/hash/464917b6103e074e1f9df7a2bf3bf6ba-Abstract-Conference.html).” *Advances in Neural Information Processing Systems* **38** (NeurIPS 2025), pp. 54834–54869, 2025. [DOI](https://doi.org/10.52202/085713-1644).
+
+<details>
+<summary>BibTeX</summary>
 
 ```bibtex
 @inproceedings{NEURIPS2025_464917b6,
@@ -42,3 +45,5 @@ If you use GLIM in your research, please cite our [NeurIPS 2025 paper](https://p
   url       = {https://proceedings.neurips.cc/paper_files/paper/2025/file/464917b6103e074e1f9df7a2bf3bf6ba-Paper-Conference.pdf}
 }
 ```
+
+</details>
